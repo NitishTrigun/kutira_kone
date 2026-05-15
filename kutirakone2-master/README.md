@@ -2,6 +2,11 @@
 
 Kutira-Kone is a hyper-local community marketplace designed to reduce textile waste. It connects home-based tailors and boutique owners who have excess fabric scraps with artisans looking for small pieces for patchwork, doll making, and other upcycling projects.
 
+## Author
+Nitish Trigun
+1TJ22IS042
+T. John Institute of Technology
+
 ## 🚀 Key Features
 - **Smart Discovery**: Browse fabric scraps within a 5km radius of your current location.
 - **Real-time Database**: Powered by Firebase Firestore for instant updates across all users.
@@ -28,4 +33,4 @@ Kutira-Kone is a hyper-local community marketplace designed to reduce textile wa
 - **Community**: Connecting local entrepreneurs and tailors.
 
 ---
-*Developed as a Major Project by kgrajesh.*
+*Developed as a Major Project by Nitish Trigun.*
