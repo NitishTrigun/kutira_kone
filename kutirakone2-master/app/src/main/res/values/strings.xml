@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Kutira-Kone</string>
+    <string name="title_header">Kutira-Kone Fabric Swap</string>
+    <string name="btn_upload">Upload New Fabric</string>
+</resources>
